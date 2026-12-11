@@ -46,7 +46,9 @@ Se `ADMIN_PASSWORD` estiver vazia na primeira execução do seed, o backend gera
 docker compose logs backend
 ```
 
-Anote-a ali. Uma nova execução do seed não mostra a senha de novo e não substitui a senha de um administrador que já existe.
+Anote-a ali. Uma nova execução do seed não mostra a senha de novo e não substitui uma senha já alterada.
+
+Se o banco ainda tiver um usuário com a senha publicada pela versão anterior, o próximo seed troca essa senha. Para o e-mail de `ADMIN_EMAIL`, usa `ADMIN_PASSWORD` quando ela estiver definida. Nos outros casos, gera uma senha aleatória e a imprime uma vez no log.
 
 ## Rotas principais
 
